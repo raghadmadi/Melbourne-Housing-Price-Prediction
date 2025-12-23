@@ -65,6 +65,6 @@ The following regression models were implemented and compared using **cross-vali
 ```bash
 pip install numpy pandas matplotlib seaborn scikit-learn
 
-## 8)  Authors
-Raghad Hayel Almadee – University of Jordan
-Malak Mahmoud Wahbeh
+**8) Authers **
+**Raghad Almade**
+Malak Wahbeh 
