@@ -4,7 +4,7 @@
 This project analyzes the **Melbourne Housing Market Dataset** and applies multiple **machine learning regression models** to predict house prices.  
 It focuses on data preprocessing, feature engineering, model comparison, and performance evaluation.
 
-The project was completed as a **final university project** using Python and scikit-learn.
+This project was completed as part of the **Artificial Intelligence and Machine Learning course** at the **University of Jordan**.
 
 ## 2) Dataset
 - **Name:** Melbourne Housing Market Dataset
